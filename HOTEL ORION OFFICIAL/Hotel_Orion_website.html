@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171713">
+<title>Hotel Orion | A Comfortable Stay in Chandkheda, Ahmedabad</title>
+<meta name="description" content="Discover Hotel Orion at Dwarkesh Radiance, near Tapovan Circle, Chandkheda, Ahmedabad. Explore the property and contact the hotel for enquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#171713;--cream:#f4f0e8;--gold:#c8a96b;--muted:#aaa397}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+header{position:absolute;top:0;left:0;width:100%;z-index:5;border-bottom:1px solid #ffffff25}.nav{height:88px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:'Playfair Display',serif;letter-spacing:3px;font-size:22px}.brand small{display:block;font:9px 'DM Sans',sans-serif;letter-spacing:5px;color:var(--gold);text-align:center;margin-top:5px}.links{display:flex;gap:30px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#eee}.links a:hover{color:var(--gold)}.menu{display:none;background:none;color:white;border:0;font-size:25px}
+.hero{min-height:760px;height:94vh;max-height:900px;display:flex;align-items:center;position:relative;background:linear-gradient(115deg,rgba(12,12,10,.94),rgba(35,31,23,.76)),radial-gradient(circle at 75% 35%,#6d5b3d 0,#29251d 38%,#171713 78%)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--ink),transparent 34%)}.hero-content{position:relative;z-index:1;padding-top:100px;max-width:700px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:4px;text-transform:uppercase}.hero h1{font:clamp(54px,8vw,100px)/1.02 'Playfair Display',serif;font-weight:400;margin:24px 0}.hero p{max-width:470px;color:#e2ded5;font-size:15px;line-height:1.9}.btn{display:inline-block;border:1px solid var(--gold);padding:16px 25px;color:var(--cream);font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-top:24px;transition:.25s}.btn:hover{background:var(--gold);color:#171713}.scroll{position:absolute;bottom:54px;right:5%;z-index:2;color:var(--gold);font-size:10px;letter-spacing:3px;writing-mode:vertical-rl}
+section{padding:110px 0}.intro{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.intro h2,.section-head h2{font:clamp(38px,5vw,58px)/1.13 'Playfair Display',serif;font-weight:400;margin:18px 0}.intro p,.section-head p{color:#bcb6aa;line-height:1.9;font-size:14px}.intro-art{min-height:430px;background:linear-gradient(145deg,#4b4130,#25231d 55%,#171713);position:relative}.intro-art:after{content:"";position:absolute;inset:18px;border:1px solid #ffffff55;pointer-events:none}.intro-art.logo-art{background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden}.intro-art.logo-art img{width:100%;height:100%;max-height:560px;object-fit:contain;display:block}
+.amenities{background:#211f19}.section-head{text-align:center;max-width:650px;margin:0 auto 55px}.amenity-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#514936}.amenity{background:#211f19;text-align:center;padding:36px 15px}.amenity .symbol{font-size:25px;color:var(--gold)}.amenity h3{font:20px 'Playfair Display',serif;font-weight:400}.amenity p{font-size:12px;color:var(--muted);line-height:1.7}
+.gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:230px 230px;gap:14px}.gallery-grid img{width:100%;height:100%;object-fit:cover;filter:brightness(.82)}.gallery-placeholder{width:100%;height:100%;min-height:190px;background:linear-gradient(135deg,#514633,#29251d 55%,#171713);border:1px solid #ffffff18}.gallery-grid img:first-child{grid-row:span 2}
+.location{background:#211f19}.location-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}.map{width:100%;height:390px;border:0;filter:grayscale(.85) contrast(.9)}.location h2{font:48px 'Playfair Display',serif;font-weight:400}.location p{color:#bcb6aa;line-height:1.9;font-size:14px}
+footer{padding:45px 0;border-top:1px solid #ffffff20}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;color:#aaa397;font-size:11px}.foot strong{font:20px 'Playfair Display',serif;color:var(--cream);letter-spacing:2px}
+
+.booking-section{background:#211f19}.booking-panel{max-width:900px;margin:auto;border:1px solid #6b5b3c;padding:clamp(24px,5vw,48px);background:#191813}.booking-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.booking-field label{display:block;color:var(--gold);font-size:10px;letter-spacing:2px;text-transform:uppercase;margin-bottom:9px}.booking-field input,.booking-field select{width:100%;padding:15px 13px;background:#25231d;border:1px solid #62563e;color:var(--cream);font:14px 'DM Sans',sans-serif;border-radius:0;min-height:49px}.booking-field input:focus,.booking-field select:focus{outline:1px solid var(--gold);border-color:var(--gold)}.booking-field input::-webkit-calendar-picker-indicator{filter:invert(.8)}.booking-summary{margin-top:28px;padding:22px;background:#25231d;border-left:2px solid var(--gold);display:grid;grid-template-columns:1fr auto;gap:8px 18px;align-items:center}.booking-summary small{color:#aaa397;font-size:12px;line-height:1.7}.booking-total{font:28px 'Playfair Display',serif;color:var(--gold);text-align:right}.booking-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.booking-actions .btn{margin-top:0;cursor:pointer;background:transparent;font-family:'DM Sans',sans-serif}.booking-note{font-size:11px;color:#aaa397;line-height:1.8;margin:18px 0 0}.booking-error{display:none;color:#f0a69b;font-size:12px;margin-top:14px}.booking-error.show{display:block}.secondary-link{display:inline-block;color:var(--gold);font-size:12px;letter-spacing:1px;text-decoration:underline;text-underline-offset:5px;margin-top:18px}
+@media(max-width:600px){.booking-grid{grid-template-columns:1fr;gap:17px}.booking-summary{grid-template-columns:1fr}.booking-total{text-align:left}.booking-actions{flex-direction:column}.booking-actions .btn{text-align:center}}
+
+@media(max-width:760px){.nav{height:75px}.links{display:none;position:absolute;top:75px;left:0;width:100%;padding:25px;background:#171713;flex-direction:column;gap:20px}.links.open{display:flex}.menu{display:block}.hero{min-height:700px;height:88vh}.intro,.location-grid{grid-template-columns:1fr;gap:35px}.intro-art{min-height:320px}.amenity-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 190px 190px}.gallery-grid img:first-child{grid-row:auto;grid-column:span 2}.location h2{font-size:40px}.foot{flex-direction:column;text-align:center}.scroll{display:none}section{padding:80px 0}}
+.quick-actions{position:fixed;right:20px;bottom:20px;z-index:30;display:flex;flex-direction:column;gap:10px}
+.quick-action{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 5px 20px #0007;transition:transform .2s,filter .2s}
+.quick-action:hover{transform:translateY(-3px);filter:brightness(1.1)}
+.quick-action.whatsapp{background:#25D366}
+.quick-action.directions{background:#c8a96b;color:#171713}
+.quick-action svg{width:22px;height:22px;display:block}
+.quick-action .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:600px){.quick-actions{right:13px;bottom:14px}.quick-action{width:44px;height:44px}}
+
+/* Hotel room gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:270px;gap:16px}
+.room-card{position:relative;overflow:hidden;background:#25231d;border:1px solid #ffffff18;min-width:0}
+.room-card img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.86);transition:transform .5s,filter .3s}
+.room-card:hover img{transform:scale(1.045);filter:brightness(1)}
+.room-card.featured{grid-column:span 2}
+.room-label{position:absolute;left:14px;bottom:14px;padding:9px 13px;background:rgba(23,23,19,.88);border:1px solid #c8a96b;color:#f4f0e8;font-size:10px;letter-spacing:1.6px;text-transform:uppercase;backdrop-filter:blur(8px)}
+.room-label small{display:block;color:#c8a96b;font-size:9px;letter-spacing:1.3px;margin-top:4px}
+@media(max-width:760px){.gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:210px;gap:10px}.room-card.featured{grid-column:span 2}}
+@media(max-width:420px){.gallery-grid{grid-template-columns:1fr;grid-auto-rows:230px}.room-card.featured{grid-column:span 1}}
+
+
+/* Video dashboard and glass booking panel */
+.hero{min-height:760px;height:94vh;max-height:960px;padding:0;display:flex;align-items:center;overflow:hidden;background:#171713;isolation:isolate}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;z-index:-3}
+.hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(10,10,9,.82) 0%,rgba(10,10,9,.53) 48%,rgba(10,10,9,.38) 100%),linear-gradient(0deg,rgba(10,10,9,.72),transparent 42%)}
+.hero:after{z-index:-1;background:linear-gradient(0deg,var(--ink),transparent 20%)}
+.hero-layout{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(340px,.72fr);gap:clamp(35px,7vw,100px);align-items:center;padding-top:105px;padding-bottom:55px}
+.hero-content{padding-top:0;max-width:650px}.hero h1{font-size:clamp(48px,6.5vw,82px)}
+.hero-booking{width:100%;max-width:470px;justify-self:end;padding:clamp(22px,3vw,34px);border:1px solid rgba(255,255,255,.38);border-radius:22px;background:rgba(255,255,255,.13);box-shadow:0 20px 65px rgba(0,0,0,.24);backdrop-filter:blur(22px) saturate(145%);-webkit-backdrop-filter:blur(22px) saturate(145%)}
+.glass-kicker{font-size:9px;letter-spacing:3px;color:#e5c98f}.hero-booking h2{font:34px 'Playfair Display',serif;font-weight:400;margin:10px 0 24px;color:#fff}
+.hero-date-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.glass-field{display:block;padding:12px 13px 10px;border:1px solid rgba(255,255,255,.34);border-radius:12px;background:rgba(255,255,255,.12);min-width:0}.glass-field span{display:block;font-size:9px;letter-spacing:1.8px;color:#f0d69f;margin-bottom:9px}.glass-field input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:#fff;color-scheme:dark;font:13px 'DM Sans',sans-serif}.glass-field input::-webkit-calendar-picker-indicator{filter:invert(1);cursor:pointer}
+.glass-cta{width:100%;margin-top:15px;padding:16px 18px;border:1px solid rgba(255,255,255,.5);border-radius:12px;background:rgba(255,255,255,.2);color:#fff;font:600 11px 'DM Sans',sans-serif;letter-spacing:2px;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center;cursor:pointer;backdrop-filter:blur(12px);transition:background .2s,transform .2s}.glass-cta:hover{background:rgba(255,255,255,.32);transform:translateY(-2px)}.glass-cta span{font-size:20px;color:#f0d69f}.glass-note{margin:13px 0 0;color:#eee;font-size:10px;line-height:1.7}
+.hero-discover{background:rgba(255,255,255,.08);backdrop-filter:blur(8px)}
+@media(max-width:760px){.hero{height:auto;min-height:900px;max-height:none;align-items:flex-start}.hero-video{object-position:center center}.hero-shade{background:linear-gradient(180deg,rgba(10,10,9,.5),rgba(10,10,9,.72) 48%,rgba(10,10,9,.88))}.hero-layout{grid-template-columns:1fr;gap:34px;padding-top:130px;padding-bottom:105px}.hero-content{max-width:600px}.hero h1{font-size:clamp(48px,13vw,70px);margin:18px 0}.hero p{font-size:13px}.hero-booking{justify-self:stretch;max-width:560px}.scroll{display:none}}
+@media(max-width:420px){.hero-date-grid{grid-template-columns:1fr}.hero-booking{padding:21px}.hero-booking h2{font-size:30px}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">HOTEL ORION<small>HOTEL</small></a><nav class="links" id="links"><a href="#story">Our story</a><a href="#facilities">Facilities</a><a href="#rates">Rates</a><a href="#booking">Book a stay</a><a href="#gallery">Gallery</a><a href="#location">Location</a><a href="#contact">Contact</a></nav><button class="menu" aria-label="Open menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button></div></header>
+<main>
+<section class="hero" id="dashboard" aria-label="Hotel Orion dashboard">
+<video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="hotel-rooms/dsc_0578.jpg"><source src="hotel-rooms/orion-dashboard.mp4" type="video/mp4">Your browser does not support the video tag.</video>
+<div class="hero-shade"></div>
+<div class="wrap hero-layout">
+  <div class="hero-content"><div class="eyebrow">A welcoming stay in Chandkheda, Ahmedabad</div><h1>Stay a little<br><i>more beautifully.</i></h1><p>Welcome to Hotel Orion. Discover a place to pause, settle in and make the most of your time in the city.</p><a class="btn hero-discover" href="#story">Discover Hotel Orion</a></div>
+  <form class="hero-booking glass-panel" id="heroBookingForm">
+    <div class="glass-kicker">YOUR STAY, STARTS HERE</div><h2>Book your stay</h2>
+    <div class="hero-date-grid">
+      <label class="glass-field"><span>CHECK-IN</span><input type="date" id="heroCheckin" required aria-label="Check-in date"></label>
+      <label class="glass-field"><span>CHECK-OUT</span><input type="date" id="heroCheckout" required aria-label="Check-out date"></label>
+    </div>
+    <button class="glass-cta" type="submit">Continue <span aria-hidden="true">→</span></button>
+    <p class="glass-note">Choose your dates to continue your enquiry on WhatsApp.</p>
+  </form>
+</div><div class="scroll">SCROLL TO EXPLORE</div></section>
+<section id="story"><div class="wrap intro"><div><div class="eyebrow">The Hotel Orion experience</div><h2>Thoughtful comfort.<br>Warm hospitality.</h2><p>Every journey deserves a comfortable place to return to. At Hotel Orion, our aim is to make your stay in Ahmedabad welcoming, convenient and memorable.</p><p>Whether you are visiting the city for work or leisure, we look forward to welcoming you.</p><a class="btn" href="#contact">Get in touch</a></div><div class="intro-art logo-art"><img src="hotel-rooms/hotel-orion-logo.webp" alt="Hotel Orion official gold logo" loading="lazy"></div></div></section>
+<section class="amenities" id="facilities"><div class="wrap"><div class="section-head"><div class="eyebrow">Made for your stay</div><h2>Comfort in the details</h2><p>Explore the facilities available at the hotel. Please contact our team to confirm current services and availability.</p></div><div class="amenity-grid"><div class="amenity"><div class="symbol">⌁</div><h3>Comfortable stay</h3><p>A welcoming space to unwind</p></div><div class="amenity"><div class="symbol">✧</div><h3>Guest care</h3><p>Hospitality with a personal touch</p></div><div class="amenity"><div class="symbol">⌖</div><h3>City access</h3><p>Find us easily in Ahmedabad</p></div><div class="amenity"><div class="symbol">◈</div><h3>Direct assistance</h3><p>Contact the hotel team for enquiries</p></div><div class="amenity"><div class="symbol">⌘</div><h3>Free Wi-Fi</h3><p>Stay connected during your visit</p></div><div class="amenity"><div class="symbol">❄</div><h3>Air Conditioning</h3><p>Relax in a cool, comfortable room</p></div><div class="amenity"><div class="symbol">▱</div><h3>Guest Lounge</h3><p>A welcoming space to sit back and relax</p></div><div class="amenity"><div class="symbol">♧</div><h3>Warm Hospitality</h3><p>Thoughtful service and friendly assistance</p></div></div></div></section>
+
+<section id="rates" style="background:#171713;padding:75px 0"><div class="wrap" style="text-align:center;max-width:760px"><div class="eyebrow">Stay information</div><h2 style="font:clamp(38px,5vw,54px)/1.15 'Playfair Display',serif;font-weight:400;margin:18px 0">Enquire for current room rates</h2><p style="color:#bcb6aa;line-height:1.9;font-size:14px">Room rates may vary by date, room type and occupancy. Contact Hotel Orion directly to confirm the latest tariff and availability.</p><a class="btn" href="#contact">Enquire with the hotel</a><p style="font-size:11px;color:#918a7d;margin-top:15px">Rates are confirmed directly by Hotel Orion.</p></div></section>
+
+
+<section class="booking-section" id="booking"><div class="wrap"><div class="section-head"><div class="eyebrow">Direct booking enquiry</div><h2>Make your stay yours.</h2><p>Choose your dates and guest details. We’ll prepare a WhatsApp enquiry for the hotel team to confirm the room, final price and availability.</p></div>
+<div class="booking-panel"><form id="bookingForm"><div class="booking-grid">
+<div class="booking-field"><label for="checkin">Check-in</label><input type="date" id="checkin" name="checkin" required></div>
+<div class="booking-field"><label for="checkout">Check-out</label><input type="date" id="checkout" name="checkout" required></div>
+<div class="booking-field"><label for="adults">Adults</label><input type="number" id="adults" name="adults" min="1" max="20" value="2" required></div>
+<div class="booking-field"><label for="children">Children</label><input type="number" id="children" name="children" min="0" max="20" value="0" required></div>
+<div class="booking-field" style="grid-column:1/-1"><label for="room">Room preference</label><select id="room" name="room"><option value="No preference – please suggest a suitable room">No preference – please suggest a suitable room</option><option value="Please advise room options for my group">Please advise room options for my group</option></select></div>
+</div><div class="booking-summary"><div><strong id="nightCount">Select your dates</strong><br><small id="priceNote">Final room tariff and availability will be confirmed by Hotel Orion on WhatsApp.</small></div><div class="booking-total" id="estimate">—</div></div><p class="booking-error" id="bookingError" role="alert"></p><div class="booking-actions"><button class="btn" type="submit">Continue on WhatsApp</button><a class="btn" href="https://wa.me/919998155440?text=Hello%20Hotel%20Orion%2C%20I%20would%20like%20to%20request%20a%20cancellation.%20Please%20guide%20me." target="_blank" rel="noopener">Cancellation request</a></div><p class="booking-note">This is a booking request, not a confirmed reservation. This website does not have live room inventory or online payment. Your booking is confirmed only after Hotel Orion replies and accepts the request on WhatsApp.</p></form></div></div></section>
+
+<section id="gallery"><div class="wrap"><div class="section-head"><div class="eyebrow">A glimpse inside</div><h2>Rooms &amp; interiors</h2><p>Explore the room styles and interiors at Hotel Orion. Contact the hotel to confirm the exact room category and availability for your dates.</p></div>
+<div class="gallery-grid">
+  <figure class="room-card"><img src="hotel-rooms/dsc_0578.jpg" alt="Hotel Orion double bed room" loading="lazy"><figcaption class="room-label">Triple Occupancy Room<small>Suitable for three guests</small></figcaption></figure>
+  <figure class="room-card"><img src="hotel-rooms/dsc_0580.jpg" alt="Hotel Orion double bed room with colourful accents" loading="lazy"><figcaption class="room-label">Double Bed Room<small>Room view</small></figcaption></figure>
+  <figure class="room-card"><img src="hotel-rooms/dsc_0591.jpg" alt="Hotel Orion room with a round bed" loading="lazy"><figcaption class="room-label">Deluxe Room<small>Distinctive room style</small></figcaption></figure>
+  <figure class="room-card"><img src="hotel-rooms/dsc_0584.jpg" alt="Second view of Hotel Orion twin bed room" loading="lazy"><figcaption class="room-label">Twin Bed Room<small>Alternate view</small></figcaption></figure>
+  <figure class="room-card"><img src="hotel-rooms/dsc_0581.jpg" alt="Hotel Orion room interior showing television and bed" loading="lazy"><figcaption class="room-label">Room Interior<small>Bed &amp; television</small></figcaption></figure>
+  <figure class="room-card"><img src="hotel-rooms/dsc_0572.jpg" alt="Hotel Orion bathroom interior" loading="lazy"><figcaption class="room-label">Bathroom<small>Bathroom interior</small></figcaption></figure>
+</div></div></section>
+<section class="location" id="location"><div class="wrap location-grid"><div><div class="eyebrow">Find your way</div><h2>Well placed<br>in Chandkheda.</h2><p>Visit Hotel Orion, 2nd Floor, Dwarkesh Radiance, near Tapovan Circle, Nigam Nagar, Chandkheda, Ahmedabad, Gujarat 382424, India. Use the directions link to plan your journey.</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Orion%2C+2nd+Floor%2C+Dwarkesh+Radiance%2C+near+Tapovan+Circle%2C+Nigam+Nagar%2C+Chandkheda%2C+Ahmedabad%2C+Gujarat+382424">Get directions</a></div><iframe class="map" title="Hotel Orion location map" loading="lazy" src="https://maps.google.com/maps?q=Hotel+Orion%2C+2nd+Floor%2C+Dwarkesh+Radiance%2C+near+Tapovan+Circle%2C+Nigam+Nagar%2C+Chandkheda%2C+Ahmedabad%2C+Gujarat+382424&amp;z=16&amp;output=embed"></iframe></div></section>
+<section id="contact"><div class="wrap section-head"><div class="eyebrow">We would love to hear from you</div><h2>Plan your visit.</h2><p>For booking confirmations, cancellations, directions or any other information, contact Hotel Orion directly on WhatsApp.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/919998155440?text=Hello%20Hotel%20Orion%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay.">Chat with us on WhatsApp</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Orion%2C+2nd+Floor%2C+Dwarkesh+Radiance%2C+near+Tapovan+Circle%2C+Nigam+Nagar%2C+Chandkheda%2C+Ahmedabad%2C+Gujarat+382424">View hotel on Google Maps</a><p style="color:#bcb6aa;font-size:13px;margin-top:18px">WhatsApp: +91 99981 55440</p></div></section>
+</main>
+<div class="quick-actions" aria-label="Quick contact and directions">
+<a class="quick-action whatsapp" href="https://wa.me/919998155440?text=Hello%20Hotel%20Orion%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay." target="_blank" rel="noopener" aria-label="Chat with Hotel Orion on WhatsApp" title="WhatsApp">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.7 6L.2 24l6.4-1.7a11.8 11.8 0 0 0 5.5 1.4h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.1 21.7c-1.7 0-3.4-.5-4.9-1.3l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 1 1 8.3 4.6Zm5.4-7.3c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3.1 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3Z"/></svg><span class="sr-only">WhatsApp</span></a>
+<a class="quick-action directions" href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Orion%2C+2nd+Floor%2C+Dwarkesh+Radiance%2C+near+Tapovan+Circle%2C+Nigam+Nagar%2C+Chandkheda%2C+Ahmedabad%2C+Gujarat+382424" target="_blank" rel="noopener" aria-label="Get directions to Hotel Orion" title="Directions">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.7 10.3 13.7 2.3a2.4 2.4 0 0 0-3.4 0l-8 8a2.4 2.4 0 0 0 0 3.4l8 8a2.4 2.4 0 0 0 3.4 0l8-8a2.4 2.4 0 0 0 0-3.4ZM13 17v-4h-2v4H8v-5a1 1 0 0 1 1-1h4V7l5 4-5 4v-2h-2v4h2Z"/></svg><span class="sr-only">Directions</span></a>
+</div>
+<footer><div class="wrap foot"><strong>HOTEL ORION HOTEL</strong><span>Chandkheda, Ahmedabad, Gujarat, India</span><span>© <span id="year"></span> Hotel Orion</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+
+// Top dashboard dates sync with the full booking enquiry below.
+const heroCheckin=document.getElementById('heroCheckin');
+const heroCheckout=document.getElementById('heroCheckout');
+const mainCheckin=document.getElementById('checkin');
+const mainCheckout=document.getElementById('checkout');
+const localToday=new Date(); localToday.setMinutes(localToday.getMinutes()-localToday.getTimezoneOffset());
+const localTodayString=localToday.toISOString().slice(0,10);
+heroCheckin.min=localTodayString; heroCheckout.min=localTodayString;
+heroCheckin.addEventListener('change',()=>{heroCheckout.min=heroCheckin.value||localTodayString;if(heroCheckout.value && heroCheckout.value<=heroCheckin.value)heroCheckout.value='';});
+heroCheckout.addEventListener('change',()=>{if(heroCheckin.value)heroCheckout.min=heroCheckin.value;});
+document.getElementById('heroBookingForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ if(!heroCheckin.value||!heroCheckout.value||heroCheckout.value<=heroCheckin.value){heroCheckout.setCustomValidity('Choose a check-out date after check-in.');heroCheckout.reportValidity();heroCheckout.addEventListener('change',()=>heroCheckout.setCustomValidity(''),{once:true});return;}
+ mainCheckin.value=heroCheckin.value; mainCheckout.value=heroCheckout.value;
+ mainCheckin.dispatchEvent(new Event('change',{bubbles:true})); mainCheckout.dispatchEvent(new Event('change',{bubbles:true}));
+ document.getElementById('booking').scrollIntoView({behavior:'smooth',block:'start'});
+});
+
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('open')));
+const checkin=document.getElementById('checkin'), checkout=document.getElementById('checkout'), adults=document.getElementById('adults'), children=document.getElementById('children');
+const nightCount=document.getElementById('nightCount'), estimate=document.getElementById('estimate'), errorBox=document.getElementById('bookingError');
+const startingRate=0;
+const today=new Date(); today.setMinutes(today.getMinutes()-today.getTimezoneOffset()); const todayString=today.toISOString().slice(0,10); checkin.min=todayString; checkout.min=todayString;
+function updateBooking(){
+  errorBox.classList.remove('show'); errorBox.textContent='';
+  checkout.min=checkin.value||todayString;
+  if(checkin.value && checkout.value){
+    const start=new Date(checkin.value+'T00:00:00'), end=new Date(checkout.value+'T00:00:00');
+    const nights=Math.round((end-start)/86400000);
+    if(nights>0){nightCount.textContent=nights+' night'+(nights===1?'':'s'); estimate.textContent='Rate on request';}
+    else {nightCount.textContent='Check-out must be later';estimate.textContent='—';}
+  } else {nightCount.textContent='Select your dates';estimate.textContent='—';}
+}
+checkin.addEventListener('change',()=>{if(checkout.value && checkout.value<=checkin.value) checkout.value='';updateBooking();});
+checkout.addEventListener('change',updateBooking); adults.addEventListener('input',updateBooking); children.addEventListener('input',updateBooking);
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault(); const start=checkin.value,end=checkout.value; const a=Number(adults.value),c=Number(children.value);
+ if(!start||!end||end<=start){errorBox.textContent='Please choose a valid check-in and check-out date. Check-out must be after check-in.';errorBox.classList.add('show');return;}
+ if(!Number.isInteger(a)||a<1||a>20||!Number.isInteger(c)||c<0||c>20){errorBox.textContent='Please enter a valid number of guests.';errorBox.classList.add('show');return;}
+ const nights=Math.round((new Date(end+'T00:00:00')-new Date(start+'T00:00:00'))/86400000);
+ const msg=`Hello Hotel Orion, I would like to request a booking.
+
+Check-in: ${start}
+Check-out: ${end}
+Nights: ${nights}
+Adults: ${a}
+Children: ${c}
+Room preference: ${document.getElementById('room').value}
+Rate: Please share the current tariff for these dates.
+
+Please confirm room options, availability and final price. I understand this is a request and not a confirmed reservation.`;
+ window.open('https://wa.me/919998155440?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+</script>
+</body></html>
