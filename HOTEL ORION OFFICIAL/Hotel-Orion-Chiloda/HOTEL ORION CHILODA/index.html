@@ -159,6 +159,23 @@ footer{position:relative;z-index:3;background:#11110f;border-top:1px solid #3431
 @media(max-width:800px){.facilities-section{padding:90px 7vw}.facilities-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.facility-item{min-height:145px;padding:22px 12px}.facilities-section h2{margin-bottom:32px}}
 @media(max-width:420px){.facilities-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.facility-item span:last-child{font-size:13px}}
 
+/* FINAL TEXT-CONTRAST FIX: keep text readable on the light hallway section */
+.next-section,
+.next-section .section-inner,
+.next-section .section-copy { color: #25271f !important; }
+.next-section .section-copy h2,
+.next-section .section-copy h2 em { color: #25271f !important; }
+.next-section .section-copy p,
+.next-section .section-copy p * {
+  color: #55584e !important;
+  -webkit-text-fill-color: #55584e !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+.next-section .features,
+.next-section .features span { color: #68764a !important; }
+.next-section .section-kicker { color: #68764a !important; }
+
 </style>
 </head>
 <body>
