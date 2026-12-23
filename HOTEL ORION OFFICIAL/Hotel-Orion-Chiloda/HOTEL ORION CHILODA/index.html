@@ -39,13 +39,13 @@ h1 em{font-weight:400}
 .section-kicker{font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);padding-top:13px}
 .section-copy h2{font-size:clamp(42px,6vw,76px);font-weight:400;line-height:1.03;letter-spacing:-.035em;margin:0 0 30px}
 .section-copy h2 em{color:#c8ad83}
-.section-copy p{max-width:620px;font:800 15px/1.95 Arial,sans-serif;color:#fff!important;-webkit-text-fill-color:#fff;opacity:1;margin:0;text-shadow:0 2px 10px rgba(0,0,0,.9)}
+.section-copy p{max-width:620px;font:800 15px/1.95 Arial,sans-serif;color:#fff; -webkit-text-fill-color:currentColor; opacity:1;margin:0;text-shadow:0 2px 10px rgba(0,0,0,.9)}
 .rule{height:1px;background:#45413a;margin:44px 0 25px}
 .features{display:flex;gap:35px;flex-wrap:wrap;font:10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#e4d7c4}
 footer{position:relative;z-index:3;background:#11110f;border-top:1px solid #34312b;padding:25px 8vw;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#9d978c;font:10px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
 @media(max-width:700px){
  .hero-stage{min-height:125svh}.hero-background{height:100svh}.hero-content{min-height:125svh;padding:120px 0 0;justify-content:flex-start}
- .hero::before{background-position:48% center}
+ .hero-background::before{background-position:48% center}
  .topbar{padding:20px 6vw}.top-note{display:none}
  .hero-content{width:88vw;padding:120px 0 0;justify-content:flex-start}
  .eyebrow{font-size:9px;line-height:1.7}
@@ -91,8 +91,8 @@ footer{position:relative;z-index:3;background:#11110f;border-top:1px solid #3431
 .next-section .section-kicker{color:#68764a;}
 .next-section .section-copy h2{color:#24261f;}
 .next-section .section-copy h2 em{color:#68764a;}
-.next-section .section-copy p{color:#55584e;}
-.next-section .rule{background:#e2e5da;}
+.next-section .section-copy p{color:#55584e !important;-webkit-text-fill-color:#55584e;text-shadow:none;}
+.next-section .rule{background:#d8d8ce;}
 .next-section .features{color:#68764a;}
 .next-section a,
 .next-section button,
